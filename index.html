@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris MVP</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="hud">
+        <div>
+          <div class="label">Score</div>
+          <div id="score" class="value">0</div>
+        </div>
+        <div class="actions">
+          <button id="restartBtn" type="button" class="btn">Restart (R)</button>
+        </div>
+      </header>
+
+      <main class="gameWrap">
+        <canvas id="gameCanvas" aria-label="Tetris board" role="img"></canvas>
+        <div id="overlay" class="overlay" hidden>
+          <div class="overlayCard">
+            <div id="overlayTitle" class="overlayTitle">Game Over</div>
+            <div class="overlayText">Final score: <span id="overlayScore" class="mono">0</span></div>
+            <div class="overlayHint">Press R or click Restart</div>
+            <button id="overlayRestartBtn" type="button" class="btn primary">Restart</button>
+          </div>
+        </div>
+      </main>
+
+      <footer class="help">
+        <div class="mono">Controls: ← → move, ↓ soft drop, ↑ or X rotate, Space hard drop, R restart</div>
+      </footer>
+    </div>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
+
